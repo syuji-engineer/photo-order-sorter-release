@@ -1,0 +1,4 @@
+手書き数字認識モデルは scikit-learn の load_digits() に含まれる
+Optical Recognition of Handwritten Digits データセット（E. Alpaydin、C. Kaynak、UCI Machine Learning Repository）を用いて学習した多層パーセプトロンです。
+この配布物には学習データそのものは含まず、学習済みの重みと推論用コードを含みます。
+一般OCRエンジンには同梱ライセンスの Tesseract.js / Tesseract.js-core を使用しています。
